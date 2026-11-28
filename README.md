@@ -1,3 +1,4 @@
+![AI Inbox Manager](ai-inbox-manager-banner-1280x720.jpg)
 
 # AI Inbox Manager – Product 001
 
