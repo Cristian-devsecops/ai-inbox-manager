@@ -72,6 +72,22 @@ The workflow does not automatically send emails. Users remain in control of all 
 
 ## Project
 
+---
+
+## Successful Execution Examples
+
+### Sales Email – Successful Execution
+
+![Sales Execution](screenshots/execution-sales-success.png)
+
+### Spam Email – Successful Execution
+
+![Spam Execution](screenshots/execution-spam-success.png)
+
+### Complete Workflow Architecture
+
+![Workflow Overview](screenshots/workflow-overview.png)
+
 **AI Inbox Manager – Product 001**
 
 Developed by Cristian – DevSecOps
