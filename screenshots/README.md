@@ -7,6 +7,12 @@ Visual overview of the AI Inbox Manager automation workflow.
 
 The n8n workflow connects Gmail, OpenAI, and data storage to automate email organization.
 
+
+### Workflow Screenshot
+
+![AI Inbox Manager – Complete n8n Workflow](workflow-overview.png)
+
+
 ## 2. Email Classification
 
 Incoming emails are classified into five categories:
