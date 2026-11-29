@@ -37,5 +37,15 @@ No email is sent automatically. Users review and manually send every generated r
 
 ---
 
+## 6. Successful Execution Examples
+
+### Sales Email – Successful Execution
+
+![Sales Execution](execution-sales-success.png)
+
+### Spam Email – Successful Execution
+
+![Spam Execution](execution-spam-success.png)
+
 **Product:** AI Inbox Manager – Product 001  
 **Technology:** n8n, Gmail API, OpenAI
